@@ -1,3 +1,5 @@
+=head1 Introduction
+
 As a Git user you may be interested in enabling some hooks for your
 local Git repositories. In particular, you may be interested in
 guaranteeing that the same policies that are being enforced by the
