@@ -1,0 +1,22 @@
+=head1 Introduction
+
+Git::Hooks version 2 is a major new version and introduced a few incompatible changes mentioned below. Most of them affect only hook and plugin developers, but not users. As a user you'll be affected only if you use the CheckStructure plugin, which was removed from the distribution. If you depend on it, you may reimplement its checks using the CheckFile and the CheckReference plugins.
+
+Hook developers must be aware of the fact that the hook functions now receive as their first argument a L<Git::Repository> object with two plugins enabled: L<Git::Repository::Plugin::GitHooks> and L<Git::Repository::Plugin::Log>. Previously they received a L<Git::More> object instead.
+
+Most of the methods of the old L<Git::More> object are implemented by the L<Git::Repository::Plugin::GitHooks> plugin, so that you shouldn't need to change code that invoked them. Three methods changed, though: C<get_commit>, C<get_commits>, and C<get_affected_ref_commits>. They previously returned naked hashes representing Git commits. Now they return proper L<Git::Repository::Log> objects.
+
+Since L<Git::More> derived from the L<Git> module if you relied on any of its methods you'll have to study how to reimplement them in terms of the L<Git::Repository> methods. Probably the most frequently used method of L<Git> is C<command> to invoke a Git command. They can be replaced by L<Git::Repository>'s C<run> method.
+
+Plugin developers should be aware of some changes in the L<Git::Hooks> module I<per se>. It used to export some utility functions that were imported by using the C<:utils> tag, like this:
+
+   use Git::Hooks qw/:DEFAULT :utils/;
+
+The utility functions were: C<is_ref_enabled>, C<im_memberof>, C<match_user>, C<im_admin>, C<file_temp>,  C<eval_gitconfig>, C<post_hook>, C<redirect_output>, and C<restore_output>. These functions are now methods of the L<Git::Repository> object with the L<Git::Repository::Plugin::GitHooks> enabled. So, first you should simplify the line above like this:
+
+   use Git::Hooks;
+
+And the functions should now be invoked as methods of the C<$git> object, like this:
+
+  $git->is_ref_enabled($ref);
+
