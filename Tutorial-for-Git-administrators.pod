@@ -1,3 +1,5 @@
+=head1 Introduction
+
 As the administrator of a Git server you may be interested in enabling some
 hooks for your Git repositories to enforce project policies through source
 code verification or access rights.
