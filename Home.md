@@ -12,7 +12,7 @@ The Git::Hooks Perl module is a framework that makes it easier to implement and 
 
 The main module documents its [usage](https://metacpan.org/pod/Git::Hooks#USAGE) in detail. Each plugin is implemented as a separate module under the `Git::Hooks::` namespace. The [Git::Hooks distribution](https://metacpan.org/release/Git-Hooks) comes with a set of plugins and you can find more on [CPAN](https://metacpan.org/search?q=module%3AGit%3A%3AHooks).
 
-For a gentler introduction you can try our tutorial which has sections for Git users, Git administrators, and Gerrit administrators.
+For a gentler introduction you can try ours tutorials which has instructions for [Git users](Tutorial-for-Git-users), [Git administrators](Tutorial-for-Git-administrators), and [Gerrit administrators](Tutorial-for-Gerrit-administrators).
 
 ## Installation
 
