@@ -1,4 +1,4 @@
-# Framework for implementing Git (and Gerrit) hooks
+# Framework for implementing Git hooks
 
 ## What's this about?
 
