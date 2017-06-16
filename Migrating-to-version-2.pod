@@ -1,6 +1,6 @@
 =head1 Introduction
 
-Git::Hooks version 2 is a major new version and introduced a few incompatible changes mentioned below. Most of them affect only hook and plugin developers, but not users. As a user you'll be affected only if you use the CheckStructure plugin, which was removed from the distribution. If you depend on it, you may reimplement its checks using the CheckFile and the CheckReference plugins.
+Git::Hooks version 2 is a major new version and introduced a few incompatible changes mentioned below. Most of them affect only hook and plugin developers, but not users. As a user you'll be affected only if you use the L<Git::Hooks::CheckStructure> plugin, which was removed from the distribution. If you depend on it, you may reimplement its checks using the L<Git::Hooks::CheckFile> and the L<Git::Hooks::CheckReference> plugins.
 
 Hook developers must be aware of the fact that the hook functions now receive as their first argument a L<Git::Repository> object with two plugins enabled: L<Git::Repository::Plugin::GitHooks> and L<Git::Repository::Plugin::Log>. Previously they received a L<Git::More> object instead.
 
