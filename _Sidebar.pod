@@ -1,7 +1,0 @@
-=over
-
-=item * L<MetaCPAN|https://metacpan.org/release/Git-Hooks>
-
-=item * L<CPAN Testers Matrix|http://matrix.cpantesters.org/?dist=Git-Hooks>
-
-=back
