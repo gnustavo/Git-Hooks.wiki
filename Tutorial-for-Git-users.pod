@@ -161,10 +161,10 @@ project for this particular repository.
 =head3 Disabling plugins locally
 
 The Git configuration follows a hierarchy, reading first the system
-configuration (`/etc/gitconfig`), then the global configuration (`$HOME/.gitconfig`),
-and then the local configuration (`$GIT_DIR/config`). If you have some
+configuration (F</etc/gitconfig>), then the global configuration (F<$HOME/.gitconfig>),
+and then the local configuration (F<$GIT_DIR/config>). If you have some
 plugins enabled globally you may disable then locally by putting the
-following in the `.git/config` of a particular repository:
+following in the F<.git/config> of a particular repository:
 
     [githooks]
             disable = CheckJira
