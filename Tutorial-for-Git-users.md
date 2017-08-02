@@ -158,6 +158,17 @@ I use C<CheckJira> to remind me to cite a JIRA issue in every commit
 message. The C<jql> filter makes it accept only issues of the CDS JIRA
 project for this particular repository.
 
+=head3 Disabling plugins locally
+
+The Git configuration follows a hierarchy, reading first the system
+configuration (`/etc/gitconfig`), then the global configuration (`$HOME/.gitconfig`),
+and then the local configuration (`$GIT_DIR/config`). If you have some
+plugins enabled globally you may disable then locally by putting the
+following in the `.git/config` of a particular repository:
+
+    [githooks]
+            disable = CheckJira
+
 =head3 Disabling plugins temporarily
 
 If you prefer the default behaviour of having your C<pre-commit> and
