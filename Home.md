@@ -46,7 +46,7 @@ The best way to ask questions or to report problems is to [file an issue at GitH
 
 ## Copyright & License
 
-Git::Hooks is copyright (c) 2008-2017 of CPqD.
+Git::Hooks is copyright (c) 2008-2017 of [CPqD][http://www.cpqd.com.br].
 
 This is free software; you can redistribute it and/or modify it under the same terms as the Perl 5 programming language system itself. About the only thing you can't do is pretend that you wrote code that you didn't.
 
