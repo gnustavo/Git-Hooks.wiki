@@ -31,18 +31,18 @@ The main module documents its [usage](https://metacpan.org/pod/Git::Hooks) in de
 * [CheckAcls](https://metacpan.org/pod/Git::Hooks::CheckAcls) - branch/tag access control
 * [CheckCommit](https://metacpan.org/pod/Git::Hooks::CheckCommit) - enforce commit policies
 * [CheckFile](https://metacpan.org/pod/Git::Hooks::CheckFile) - check file names and contents
-* [CheckJira](https://metacpan.org/pod/Git::Hooks::CheckJira) - require citation of JIRA issues on commits
+* [CheckJira](https://metacpan.org/pod/Git::Hooks::CheckJira) - integrate with [JIRA](https://www.atlassian.com/software/jira), requiring that issues are cited on commits and imposing restrictions on their state
 * [CheckLog](https://metacpan.org/pod/Git::Hooks::CheckLog) - enforce log message policies
 * [CheckReference](https://metacpan.org/pod/Git::Hooks::CheckReference) - check reference names
 * [CheckRewrite](https://metacpan.org/pod/Git::Hooks::CheckRewrite) - protect against unsafe rewrites
 * [CheckWhitespace](https://metacpan.org/pod/Git::Hooks::CheckWhitespace) - detect whitespace errors
 * [GerritChangeId](https://metacpan.org/pod/Git::Hooks::GerritChangeId) - insert Gerrit's Change-Ids into commit messages
 
-For a gentler introduction you can try ours tutorials which has instructions for [Git users](Tutorial-for-Git-users), [Git administrators](Tutorial-for-Git-administrators), and [Gerrit administrators](Tutorial-for-Gerrit-administrators).
+For a gentler introduction you can try ours tutorials. They have instructions for [Git users](Tutorial-for-Git-users), [Git administrators](Tutorial-for-Git-administrators), and [Gerrit administrators](Tutorial-for-Gerrit-administrators).
 
 ## Getting Help
 
-The best way to ask questions or to report problems is to [file an issue at GitHub](https://github.com/gnustavo/Git-Hooks/issues).
+In order to ask questions or to report problems, please, [file an issue at GitHub](https://github.com/gnustavo/Git-Hooks/issues).
 
 ## Copyright & License
 
