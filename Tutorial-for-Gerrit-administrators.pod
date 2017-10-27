@@ -14,16 +14,7 @@ Gerrit's revision process takes place before the commits are integrated,
 it's more useful to enable just the other two.
 
 First, you have to create the same driver script as L<described for the
-server|/Server Driver Script>. There is a catch though. Gerrit undefines the
-C<HOME> environment variable when it runs, so that when we invoke the C<git>
-command inside one of our hooks it won't be able to read the global
-configuration file F<$HOME/.gitconfig>. So, you should define HOME in the script
-like this (obviously, using the correct value in the assignment):
-
-    #!/usr/bin/env perl
-    BEGIN { $ENV{HOME} = '/home/gerrit' }
-    use Git::Hooks;
-    run_hook($0, @ARGV);
+server|/Tutorial-for-Git-administrators#server-driver-script>.
 
 Then we must create the symlinks from the hook names to the driver
 script. However, in Gerrit there's a single F<hooks> directory per server,
